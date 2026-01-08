@@ -97,6 +97,5 @@ src/
 - **ReqRes API**: `https://reqres.in/api` (for users and login)
 - **JSONPlaceholder**: `https://jsonplaceholder.typicode.com` (for posts)
 
-## License
-
-MIT
+## Author
+Made with ❤️ by Yuvraj Singh Rathore
